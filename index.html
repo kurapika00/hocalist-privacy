@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hocaList Gizlilik Politikası / Privacy Policy</title>
+<meta name="description" content="hocaList Android uygulamasının gizlilik politikası. Privacy policy of the hocaList Android app.">
+<link rel="icon" href="data:,">
+<style>
+:root { color-scheme: light dark; --bg: #f7f9fb; --card: #fff; --text: #181c20; --muted: #47505a; --line: #d0d7de; --accent: #1f5fa8; --on-accent: #fff; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111417; --card: #1a1e22; --text: #e1e5ea; --muted: #bfc8d1; --line: #3d454e; --accent: #a6c8f2; --on-accent: #0b315b; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overflow-wrap: anywhere; }
+nav, article { max-width: 44rem; margin: 0 auto; padding: 0 1rem; }
+nav { display: flex; justify-content: flex-end; gap: .5rem; padding-top: 1rem; }
+nav a { padding: .5rem 1rem; border: 1px solid var(--line); border-radius: 2rem; color: var(--text); text-decoration: none; }
+nav a[aria-current] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+article { padding-bottom: 3rem; scroll-margin-top: 6rem; }
+html.js[lang="tr"] #en, html.js[lang="en"] #tr { display: none; }
+h1 { font-size: 1.75rem; line-height: 1.25; margin: 1.5rem 0 1rem; }
+h2 { font-size: 1.1rem; line-height: 1.4; margin: 1.75rem 0 .25rem; }
+p { margin: 0 0 .5rem; }
+a { color: var(--accent); }
+dl, .contact { background: var(--card); border: 1px solid var(--line); border-radius: 1rem; padding: .75rem 1rem; margin: 0; }
+dl div { padding: .2rem 0; }
+dt { color: var(--muted); font-size: .9rem; }
+dd { margin: 0; }
+@media (min-width: 34rem) {
+  dl div { display: flex; align-items: baseline; }
+  dt { width: 9rem; }
+}
+.contact { margin-top: 2rem; }
+.contact h2 { margin-top: 0; }
+</style>
+<script>
+// Shows one language: the one in the address (#tr or #en), otherwise the browser's. Without scripts, both are shown.
+(function () {
+  var root = document.documentElement;
+  var titles = { tr: "hocaList Gizlilik Politikası", en: "hocaList Privacy Policy" };
+  function show() {
+    var hash = location.hash.slice(1);
+    var turkish = /^tr\b/i.test(navigator.language || "");
+    var lang = hash === "tr" || hash === "en" ? hash : turkish ? "tr" : "en";
+    root.lang = lang;
+    document.title = titles[lang];
+    document.querySelectorAll("nav a").forEach(function (a) {
+      if (a.lang === lang) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+    });
+  }
+  root.className = "js";
+  show();
+  addEventListener("DOMContentLoaded", show);
+  addEventListener("hashchange", show);
+})();
+</script>
+</head>
+<body>
+<nav aria-label="Dil / Language">
+<a href="#tr" lang="tr" hreflang="tr">Türkçe</a>
+<a href="#en" lang="en" hreflang="en">English</a>
+</nav>
+<article id="tr" lang="tr">
+<h1>hocaList Gizlilik Politikası</h1>
+<dl>
+<div><dt>Uygulama</dt><dd>hocaList (Android)</dd></div>
+<div><dt>Geliştirici</dt><dd>MildlyFunctional</dd></div>
+<div><dt>İletişim</dt><dd><a href="mailto:hocalist.iletisim@gmail.com">hocalist.iletisim@gmail.com</a></dd></div>
+<div><dt>Son güncelleme</dt><dd>28 Aralık 2026</dd></div>
+</dl>
+<section>
+<h2>Resmi uygulama değildir</h2>
+<p>hocaList, Abdullah Gül Üniversitesinin (AGÜ) resmi uygulaması değildir. Üniversite tarafından hazırlanmamış veya onaylanmamıştır.</p>
+</section>
+<section>
+<h2>Veri kaynağı</h2>
+<p>Hoca ve ders bilgileri AGÜ’nün ders programlarından (calendars.agu.edu.tr/timetable) ve kontrol edilen öğrenci bildirimlerinden derlenir. Bazı hocaların bölümü verdiği derslere göre belirlenmiştir. Bilgiler eksik, hatalı veya eski olabilir; resmi bilgi için üniversitenin kaynaklarına bak.</p>
+</section>
+<section>
+<h2>Değerlendirmeler</h2>
+<p>Değerlendirmeler, adı sorulmayan öğrencilerin deneyimlerine dayanır; serbest yorum ve kişisel saldırı kabul edilmez.</p>
+</section>
+<section>
+<h2>Veri sorumlusu</h2>
+<p>Bu uygulamadaki kişisel verilerin veri sorumlusu hocaList geliştiricileridir.</p>
+</section>
+<section>
+<h2>Hocalara ait veriler</h2>
+<p>Hocaların adı, unvanı, bölümü ve dersleri; öğrencilerin hoca ve ders arayıp deneyimlerini puanlayabilmesi için gösterilir. Verilen puanlar ve etiketler hocanın adıyla birlikte özetlenir; sıralamada yalnızca yıldız puanları kullanılır.</p>
+</section>
+<section>
+<h2>Kullanıcılara ait veriler</h2>
+<p>Uygulama ad, e-posta veya telefon istemez. Sunucuya bağlanınca cihazın için rastgele bir kullanıcı kimliği oluşturulur. Oyların bu kimlikle ve kayıt zamanıyla saklanır; böylece oyunu değiştirebilir veya silebilirsin. Oylar, puanları hesaplamak için diğer kullanıcıların uygulamasına da iletilir; ancak kimin ne zaman oy verdiği iletilmez. Bildirim formuna yazdıkların, kontrol edilmek üzere gönderim zamanıyla saklanır. Bu veriler uygulama üzerinden elektronik ortamda, otomatik yollarla toplanır.</p>
+</section>
+<section>
+<h2>Verilerin saklanması</h2>
+<p>Veriler Supabase altyapısında, İrlanda’daki (Avrupa Birliği, eu-west-1) sunucularda, yani yurt dışında saklanır. İnternet bağlantısı sırasında IP adresin gibi teknik bilgiler hizmet sağlayıcıya ulaşır. Verdiğin oyu, dersin değerlendirme ekranındaki “Değerlendirmemi Sil” düğmesiyle silebilirsin. Uygulamayı kaldırmak oylarını sunucudan silmez ve sonrasında onlara erişemezsin.</p>
+</section>
+<section>
+<h2>Hakların ve başvuru</h2>
+<p>6698 sayılı KVKK’nın 11. maddesine göre verilerinin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltme veya silme isteme ve işlemeye itiraz etme gibi hakların vardır. Öğrenciler ve hocalar bu haklarla ilgili isteklerini <a href="mailto:hocalist.iletisim@gmail.com">hocalist.iletisim@gmail.com</a> adresine yazabilir. Oylar isimle saklanmadığı için sana ait oyları e-postandan bulamayabiliriz; onları uygulamadan kendin silebilirsin.</p>
+</section>
+<section class="contact">
+<h2>İletişim ve kaldırma talebi</h2>
+<p>Soru, düzeltme veya listeden isim kaldırma talepleri için bize e-posta gönderebilirsiniz.</p>
+<p><a href="mailto:hocalist.iletisim@gmail.com?subject=hocaList%20-%20%C4%B0leti%C5%9Fim%20%2F%20Kald%C4%B1rma%20Talebi">hocalist.iletisim@gmail.com</a></p>
+</section>
+</article>
+<article id="en" lang="en">
+<h1>hocaList Privacy Policy</h1>
+<dl>
+<div><dt>App</dt><dd>hocaList (Android)</dd></div>
+<div><dt>Developer</dt><dd>MildlyFunctional</dd></div>
+<div><dt>Contact</dt><dd><a href="mailto:hocalist.iletisim@gmail.com">hocalist.iletisim@gmail.com</a></dd></div>
+<div><dt>Last updated</dt><dd>28 December 2026</dd></div>
+</dl>
+<section>
+<h2>Not an official app</h2>
+<p>hocaList is not an official app of Abdullah Gül University (AGÜ). It was not created or approved by the university.</p>
+</section>
+<section>
+<h2>Data source</h2>
+<p>Professor and course information is compiled from AGÜ’s course timetables (calendars.agu.edu.tr/timetable) and from student reports that have been checked. Some professors’ departments were determined from the courses they teach. Information may be incomplete, incorrect or out of date; for official information, see the university’s own sources.</p>
+</section>
+<section>
+<h2>Ratings</h2>
+<p>Ratings are based on the experiences of students, who are not asked for their names. Free-text comments and personal attacks are not accepted.</p>
+</section>
+<section>
+<h2>Data controller</h2>
+<p>The hocaList developers are the data controller for the personal data in this app.</p>
+</section>
+<section>
+<h2>Data about professors</h2>
+<p>Professors’ names, titles, departments and courses are shown so that students can look up professors and courses and rate their experiences. The ratings and tags they receive are summarized together with the professor’s name; only the star ratings are used in the ranking.</p>
+</section>
+<section>
+<h2>Data about users</h2>
+<p>The app does not ask for a name, email address or phone number. When it connects to the server, a random user ID is created for your device. Your votes are stored with this ID and the time they were saved, so that you can change or delete them. Votes are also sent to other users’ apps to calculate the scores, but who voted and when is not. What you write in the report form is stored with the time it was sent, so that it can be reviewed. This data is collected electronically through the app, by automated means.</p>
+</section>
+<section>
+<h2>Data storage</h2>
+<p>Data is stored on Supabase infrastructure, on servers in Ireland (European Union, eu-west-1), which is outside Türkiye. While you are connected to the internet, technical information such as your IP address reaches the service provider. You can delete a vote with the “Delete My Rating” button on the course’s rating screen. Uninstalling the app does not delete your votes from the server, and you will not be able to access them afterwards.</p>
+</section>
+<section>
+<h2>Your rights and requests</h2>
+<p>Under Article 11 of the Turkish Personal Data Protection Law No. 6698 (KVKK), you have rights such as finding out whether your data is processed, requesting information about it, asking for it to be corrected or deleted, and objecting to its processing. Students and professors can send requests about these rights to <a href="mailto:hocalist.iletisim@gmail.com">hocalist.iletisim@gmail.com</a>. Because votes are not stored with names, we may not be able to find yours from your email address; you can delete them yourself in the app.</p>
+</section>
+<section class="contact">
+<h2>Contact and removal requests</h2>
+<p>You can email us with questions, corrections or requests to remove a name from the list.</p>
+<p><a href="mailto:hocalist.iletisim@gmail.com?subject=hocaList%20-%20Contact%20%2F%20Removal%20Request">hocalist.iletisim@gmail.com</a></p>
+</section>
+</article>
+</body>
+</html>
